@@ -6,4 +6,4 @@ TODO THINGS:
 - Add more tests.
 - Add difficulty.
 - Rethink about hearts buttons. Scroll?
-
+- Linting
